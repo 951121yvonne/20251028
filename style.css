@@ -1,0 +1,73 @@
+/* 將 HTML 和 Body 的邊距設為 0，確保 p5.js 畫布能完整佔據空間 */
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* 防止滾動條出現 */
+    font-family: Arial, sans-serif;
+    color: #333; /* 預設文字顏色 */
+}
+
+/* 確保 p5.js 畫布在最底層，並且居中顯示 */
+/* 相關樣式已在 sketch.js 中設定，這裡可以做一些通用 reset */
+canvas {
+    display: block; /* 移除畫布下方可能出現的空白 */
+}
+
+/* 導航選單樣式 */
+#main-menu {
+    position: fixed; /* 固定在頁面位置 */
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%); /* 垂直居中 */
+    z-index: 10; /* 確保選單在畫布上方 */
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8); /* 半透明背景 */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#main-menu ul {
+    list-style: none; /* 移除列表符號 */
+    padding: 0;
+    margin: 0;
+}
+
+#main-menu li {
+    margin: 15px 0;
+}
+
+#main-menu a {
+    text-decoration: none; /* 移除超連結底線 */
+    color: #1A53C0; /* 連結顏色 */
+    font-size: 1.2em;
+    font-weight: bold;
+    display: block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#main-menu a:hover {
+    background-color: #f71735; /* 滑鼠懸停顏色 */
+    color: white;
+}
+
+/* 封面文字樣式 */
+#cover-text {
+    position: fixed;
+    top: 20%;
+    left: 5%;
+    z-index: 10;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.9); /* 文字陰影，讓文字更突出 */
+}
+
+#cover-text h1 {
+    font-size: 2.5em;
+    color: #232323;
+    margin-bottom: 5px;
+}
+
+#cover-text p {
+    font-size: 1.2em;
+    color: #f71735;
+}
